@@ -1,0 +1,21 @@
+# Python Sanal Ortamı (Asla yükleme)
+venv/
+env/
+.env
+
+# Python Bytecode ve Önbellek
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# İşletim Sistemi Dosyaları
+.DS_Store
+Thumbs.db
+
+# Log Dosyaları (İstersen tutabilirsin ama genelde yüklenmez)
+*.log
+outputs/logs/
+
+# Büyük Veriler (Eğer CSV'ler 100MB'dan büyükse burayı aç)
+# data/raw/*.csv
